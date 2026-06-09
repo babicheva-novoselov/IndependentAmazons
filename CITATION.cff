@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this verifier, please cite the accompanying paper and this repository."
+title: "Amazon chessboard graph threshold verifier"
+type: software
+authors:
+  - family-names: "Babicheva"
+    given-names: "Tatiana"
+version: "1.0.0"
+date-released: "2026-06-09"
+abstract: "Verification scripts and finite seed data accompanying a closed-form proof for the amazon chessboard graph threshold."
+keywords:
+  - amazon chessboard graph
+  - superqueen
+  - independence number
+  - finite verification
+  - combinatorics
+license: "NOASSERTION"
